@@ -1,5 +1,3 @@
-# pipewire
-
 > last updated: 24/09/22
 
 ```
